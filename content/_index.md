@@ -95,9 +95,9 @@ sections:
           features:
             - "Silver medal for kumite in Shitokai Brunei Open Karate Championship 2023 (+55kg)"
             - "Silver medal for kumite in 20th Sabah State Karate Championship 2023 (+55kg)"
-            - "Silver medal for kumite in Wadokai Open championship 2023 (+55kg)"
+            - "Silver medal for kumite in Wadokai Open Championship 2023 (+55kg)"
             - "Silver medal for kumite in Kejohanan Skim Karate 2023 (+55kg)"
-            - "Bronze medal for kumite in Kejohanan Sukan Karate Antara Skim Skim 2022 (+55kg)"
+            - "Bronze medal for kumite in Kejohanan Sukan Karate Antara Skim-Skim 2022 (+55kg)"
           # Upload image to `assets/media/` and reference the filename here
           image: vivie.jpeg
           button:
@@ -109,7 +109,7 @@ sections:
           features:
             - "Bronze medal for kumite in Interscheme Tournament 2023"
             - "Bronze medal for kumite in Shitokai Brunei Open Karate Championship 2023 (-67kg senior category)"
-            - "Participated in North Borneo Open kumite 2024 (-67kg senior category)"
+            - "Participated for kumite in North Borneo Open 2024 (-67kg senior category)"
             - "Silver medal for kumite in Rengokai Karate Open Championship 2024 (-67kg senior category)"
             - "Participated in 12th SEAKF Brunei Darussalam 2025 (-67kg U21 category)"
           # Upload image to `assets/media/` and reference the filename here
